@@ -1,0 +1,458 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: No margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0000,0000,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.44,0:00:06.41,Main - Top,Sara,0000,0000,0000,,Come now, children. You must \Nwalk on the side of the road.
+Dialogue: 0,0:00:02.52,0:00:07.19,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#Multiplying{\c&HCDF82A&}Princesses
+Dialogue: 0,0:00:06.41,0:00:07.39,Main - Top,Boy B and C,0000,0000,0000,,Okay.
+Dialogue: 0,0:00:07.39,0:00:09.53,Main,Sara,0000,0000,0000,,Splendid. What a decorous response.
+Dialogue: 0,0:00:09.53,0:00:10.85,Main,Yume,0000,0000,0000,,Hey, hey.
+Dialogue: 0,0:00:10.90,0:00:14.57,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord2\fad(230,1)\c&HF7FCF5&\pos(315.636,276.546)}Yume Mizusawa
+Dialogue: 0,0:00:11.33,0:00:14.57,Main - Top,Yume,0000,0000,0000,,How come you talk so funny, lady?
+Dialogue: 0,0:00:14.57,0:00:17.58,Main,Sara,0000,0000,0000,,This manner of speech\Nis somewhat like my dialect.
+Dialogue: 0,0:00:17.58,0:00:19.12,Main,Yume,0000,0000,0000,,What's a dialect?
+Dialogue: 0,0:00:19.12,0:00:24.96,Main,Sara,0000,0000,0000,,A dialect is normally a linguistic \Nsystem specific to a certain region
+Dialogue: 0,0:00:24.96,0:00:27.79,Main,Sara,0000,0000,0000,,that differs from the standard language.
+Dialogue: 0,0:00:27.79,0:00:31.12,Main,Sara,0000,0000,0000,,But beyond that, there are social dialects
+Dialogue: 0,0:00:31.12,0:00:33.74,Main,Sara,0000,0000,0000,,that exist within the same community
+Dialogue: 0,0:00:33.74,0:00:36.02,Main,Sara,0000,0000,0000,,and change based on your part\N of said community.
+Dialogue: 0,0:00:36.02,0:00:41.53,Main,Sara,0000,0000,0000,,The way I speak is essentially a hybrid\Nof a local and social dialect.
+Dialogue: 0,0:00:41.53,0:00:42.75,Main,Sara,0000,0000,0000,,Do you understand now?
+Dialogue: 0,0:00:42.75,0:00:44.29,Main,Yume,0000,0000,0000,,Nope!
+Dialogue: 0,0:00:44.29,0:00:47.14,Main,Yume,0000,0000,0000,,Why do you keep calling yourself "warawa"?
+Dialogue: 0,0:00:47.14,0:00:51.72,Main,Sara,0000,0000,0000,,"Warawa" is a first-person pronoun,\Nlike how others use "boku" and "watashi."
+Dialogue: 0,0:00:52.28,0:00:57.40,Main,Sara,0000,0000,0000,,This is top secret, \Nbut I happen to be a princess.
+Dialogue: 0,0:00:57.40,0:00:58.19,Main,Yume,0000,0000,0000,,What?!
+Dialogue: 0,0:00:58.77,0:01:02.16,Main,Sara,0000,0000,0000,,And princesses use "warawa" \Nwhen they refer to themselves!
+Dialogue: 0,0:01:02.16,0:01:03.90,Main,Yume,0000,0000,0000,,So I should use it too?
+Dialogue: 0,0:01:03.90,0:01:05.92,Main,Sara,0000,0000,0000,,Oh? How did you arrive at that conclusion?
+Dialogue: 0,0:01:05.92,0:01:12.37,Main,Yume,0000,0000,0000,,Because my mommy and daddy \Nalways call me their princess!
+Dialogue: 0,0:01:12.37,0:01:15.47,Main,Sara,0000,0000,0000,,My, your parents say lovely things.
+Dialogue: 0,0:01:15.47,0:01:19.09,Main,Sara,0000,0000,0000,,All girls are indeed princesses. \NWe should all use "warawa"!
+Dialogue: 0,0:01:19.09,0:01:21.62,Main,Yume,0000,0000,0000,,Okay, then I'm gonna use "warawa" now!
+Dialogue: 0,0:01:21.62,0:01:23.95,Main,Sara,0000,0000,0000,,Very good. Warawa to your heart's content.
+Dialogue: 0,0:01:23.95,0:01:26.16,Main,Girl A,0000,0000,0000,,Hey, hey, what's "warawa"?
+Dialogue: 0,0:01:26.16,0:01:29.93,Main,Yume,0000,0000,0000,,Apparently it's what all girls\Nare supposed to call themselves.
+Dialogue: 0,0:01:29.93,0:01:32.45,Main,Yume,0000,0000,0000,,So warawa am warawa!
+Dialogue: 0,0:01:32.45,0:01:33.34,Main,Girl A,0000,0000,0000,,Wow!
+Dialogue: 0,0:01:33.34,0:01:35.18,Main,Girl B,0000,0000,0000,,Does that mean I should use it too?
+Dialogue: 0,0:01:35.18,0:01:37.06,Main,Yume,0000,0000,0000,,Yeah, you should!
+Dialogue: 0,0:01:37.06,0:01:39.79,Main,Girl A,0000,0000,0000,,Then I'm gonna use "warawa" starting today!
+Dialogue: 0,0:01:39.79,0:01:40.89,Main - Top,Girl C,0000,0000,0000,,Me too!
+Dialogue: 0,0:01:39.79,0:01:43.16,Main,Sara,0000,0000,0000,,My goodness. Children are \Njust so impressionable.
+Dialogue: 0,0:01:40.89,0:01:43.99,Main - Top,Girls,0000,0000,0000,,Warawa! Warawa!
+Dialogue: 0,0:03:14.54,0:03:19.21,Main,Sign,0000,0000,0000,,{\fad(520,1)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#{\c&HD583C8&}Gambler{\c&HFFFFFF&}LadyKnight
+Dialogue: 0,0:03:16.29,0:03:19.43,Main - Top,Noa,0000,0000,0000,,So this is what your skin feels like...
+Dialogue: 0,0:03:19.43,0:03:21.52,Main,Noa,0000,0000,0000,,I am so unworthy!
+Dialogue: 0,0:03:21.52,0:03:23.69,Main,Noa,0000,0000,0000,,Thank you for blessing me. \NThank you for blessing me.
+Dialogue: 0,0:03:21.96,0:03:23.19,Main - Top,Livia,0000,0000,0000,,Noa-dono?
+Dialogue: 0,0:03:23.70,0:03:27.40,Main,Livia,0000,0000,0000,,Er... what purpose does this serve?
+Dialogue: 0,0:03:28.01,0:03:31.35,Main,Noa,0000,0000,0000,,We are in the final stages \Nof creating your statue,
+Dialogue: 0,0:03:31.35,0:03:35.81,Main,Noa,0000,0000,0000,,therefore we cannot rely on machines. \NWe need the delicate touch of human hands.
+Dialogue: 0,0:03:35.81,0:03:41.51,Main,Noa,0000,0000,0000,,Which means that I must ingrain\Nthe feel of your skin into my fingers.
+Dialogue: 0,0:03:42.78,0:03:47.24,Main,Livia,0000,0000,0000,,I see. When will the dolls be completed?
+Dialogue: 0,0:03:47.24,0:03:51.54,Main,Noa,0000,0000,0000,,I-I believe I can come up with a \Nprototype in about three days.
+Dialogue: 0,0:03:51.54,0:03:54.90,Main,Livia,0000,0000,0000,,Brilliant. We'll make it\N in time for Christmas.
+Dialogue: 0,0:03:55.51,0:03:59.52,Main,Livia,0000,0000,0000,,Could I perchance have one of the \Ndolls when they are complete?
+Dialogue: 0,0:03:59.52,0:04:03.78,Main,Noa,0000,0000,0000,,Of course. Do you have plans on Christmas?
+Dialogue: 0,0:04:04.33,0:04:10.09,Main,Livia,0000,0000,0000,,I heard it's customary in this nation\Nto give a present to someone special to you.
+Dialogue: 0,0:04:10.09,0:04:13.26,Main,Livia,0000,0000,0000,,So I'd like to give my doll as my gift.
+Dialogue: 0,0:04:13.26,0:04:15.35,Main,Noa,0000,0000,0000,,A-And who is your special someone?
+Dialogue: 0,0:04:15.69,0:04:17.23,Main,Livia,0000,0000,0000,,That would be my master.
+Dialogue: 0,0:04:17.23,0:04:19.52,Main,Noa,0000,0000,0000,,Our savior's master?!
+Dialogue: 0,0:04:19.52,0:04:22.13,Main,Noa,0000,0000,0000,,Doesn't that mean they are essentially a god?
+Dialogue: 0,0:04:22.13,0:04:24.95,Main,Noa,0000,0000,0000,,Has the divine descended on our \Nworld in the present age?
+Dialogue: 0,0:04:25.24,0:04:29.10,Main,Livia,0000,0000,0000,,As I keep trying to tell you, I'm no savior.
+Dialogue: 0,0:04:29.10,0:04:34.95,Main,Livia,0000,0000,0000,,I came to this world with my master,\Nserving as an attendant.
+Dialogue: 0,0:04:34.95,0:04:36.70,Main,Noa,0000,0000,0000,,Oh, I see.
+Dialogue: 0,0:04:36.70,0:04:41.43,Main,Livia,0000,0000,0000,,Even while I'm here in this world,\Nit is my duty to protect the princess.
+Dialogue: 0,0:04:41.43,0:04:45.21,Main,Noa,0000,0000,0000,,Princess? So your master is a woman?
+Dialogue: 0,0:04:45.21,0:04:45.93,Main,Livia,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:45.93,0:04:47.00,Main,Noa,0000,0000,0000,,How old is she?
+Dialogue: 0,0:04:47.00,0:04:48.38,Main,Livia,0000,0000,0000,,I believe thirteen or so.
+Dialogue: 0,0:04:48.92,0:04:50.34,Main,Noa,0000,0000,0000,,Thirteen...
+Dialogue: 0,0:04:50.80,0:04:56.13,Main,Noa,0000,0000,0000,,And where is she right now? Do you not \Nneed to be by her side to protect her?
+Dialogue: 0,0:04:56.13,0:04:59.82,Main,Livia,0000,0000,0000,,My princess is so capable \Nthat I cannot compare!
+Dialogue: 0,0:05:00.32,0:05:04.78,Main,Livia,0000,0000,0000,,She's already used her abilities \Nto find her place in this world.
+Dialogue: 0,0:05:05.44,0:05:10.95,Main,Livia,0000,0000,0000,,With how low I've fallen, I have \Nno right to serve her as I am now.
+Dialogue: 0,0:05:10.95,0:05:14.54,Main,Noa,0000,0000,0000,,Please don't say such things, Livia-sama.
+Dialogue: 0,0:05:14.54,0:05:20.01,Main,Noa,0000,0000,0000,,You have already saved me\Njust by being by my side.
+Dialogue: 0,0:05:20.68,0:05:23.38,Main,Livia,0000,0000,0000,,I'm glad to hear that!
+Dialogue: 0,0:05:23.38,0:05:26.00,Main,Livia,0000,0000,0000,,A-Also, that tickles a bit...
+Dialogue: 0,0:05:26.29,0:05:29.26,Main,Noa,0000,0000,0000,,Now, Livia-sama, let us continue \Ngetting your measurements!
+Dialogue: 0,0:05:29.26,0:05:32.62,Main,Noa,0000,0000,0000,,I need the minutest of details\N from top to bottom.
+Dialogue: 0,0:05:31.47,0:05:33.40,Main - Top,Livia,0000,0000,0000,,Er, um, maybe not there—
+Dialogue: 0,0:05:33.40,0:05:37.27,Main,Noa,0000,0000,0000,,Oh, no! I am recreating the \Nprecious figure of our savior!
+Dialogue: 0,0:05:37.27,0:05:39.75,Main,Noa,0000,0000,0000,,I cannot allow even the \Nsmallest of compromises!
+Dialogue: 0,0:05:39.75,0:05:42.02,Main,Livia,0000,0000,0000,,U-U-Um, I... Uh...
+Dialogue: 0,0:05:48.36,0:05:54.33,Main,Sign,0000,0000,0000,,{\fnArial\fs12\shad0\pos(166.4,195.6)\c&H525355&\3c&HDEE4D3&}Temp
+Dialogue: 0,0:05:48.36,0:05:54.33,Main,Sign,0000,0000,0000,,{\fnArial\fs12\shad0\c&H525355&\3c&HD1D3DC&\pos(372.8,196.4)}Humidity
+Dialogue: 0,0:05:48.59,0:05:52.70,Main,Noa,0000,0000,0000,,By the way, Livia-sama, isn't it about \Ntime for you to go play pachinko?
+Dialogue: 0,0:05:52.70,0:05:54.32,Main,Livia,0000,0000,0000,,Oh, you're right!
+Dialogue: 0,0:05:54.65,0:05:56.84,Main,Noa,0000,0000,0000,,Here are your war funds for the day.
+Dialogue: 0,0:05:56.84,0:05:58.29,Main,Livia,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:05:59.18,0:06:01.76,Main,Livia,0000,0000,0000,,I shall now be heading out.
+Dialogue: 0,0:06:01.76,0:06:04.28,Main,Noa,0000,0000,0000,,Godspeed, Livia-sama!
+Dialogue: 0,0:06:07.13,0:06:09.86,Main - Italics,Livia,0000,0000,0000,,I must find a machine that \Nwill allow me to win.
+Dialogue: 0,0:06:09.86,0:06:12.12,Flashback,Kurinohara,0000,0000,0000,,Once you become a seasoned gambler,
+Dialogue: 0,0:06:12.12,0:06:14.34,Flashback,Kurinohara,0000,0000,0000,,you can actually hear the \Nmachines talk to you.
+Dialogue: 0,0:06:14.58,0:06:16.25,Flashback,Livia,0000,0000,0000,,They speak to you?
+Dialogue: 0,0:06:16.25,0:06:20.98,Flashback,Kurinohara,0000,0000,0000,,Exactly! The voice within the \Nmachines beckons you!
+Dialogue: 0,0:06:20.98,0:06:23.56,Flashback,Kurinohara,0000,0000,0000,,"Play me," they say!
+Dialogue: 0,0:06:36.19,0:06:38.19,Main - Italics,Livia,0000,0000,0000,,This machine is calling me!
+Dialogue: 0,0:06:38.48,0:06:40.78,Main - Italics,Livia,0000,0000,0000,,Let us fight fair and square!
+Dialogue: 0,0:06:55.61,0:07:01.72,Main,Livia,0000,0000,0000,,Again, I'd like to refrain from losing when \Nall those exciting visuals are playing!
+Dialogue: 1,0:07:01.72,0:07:05.77,Main,Livia,0000,0000,0000,,It hurts so much more than \Njust losing regularly!
+Dialogue: 0,0:07:01.73,0:07:05.77,Main,Sign,0000,0000,0000,,{\fnArial\fs10\fry-10\frz-2\shad0\c&H583AB9&\3c&HE2E6E1&\b1\pos(141.6,260.4)}Famous {\fs12\c&H312F34&}Gifu Tanmen\N{\fs10\c&H583AB9&}Gifu Flagship Shop
+Dialogue: 0,0:07:01.73,0:07:05.77,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs18\shad0\fay-.13\c&H7A5CBF&\3c&HF7F2F2&\pos(205.6,85.2)}"When you think of Gifu..."
+Dialogue: 0,0:07:01.73,0:07:05.77,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay-.07\fry-20\c&H524E51&\3c&HF7F2F2&\pos(195.2,135.6)}Gifu Tanmen
+Dialogue: 0,0:07:01.73,0:07:05.77,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay-.03\fs12\c&H6B9D57&\3c&HEFEAF1&\pos(200.8,194)}Gifu Flagship Store
+Dialogue: 0,0:07:07.32,0:07:09.10,Main,Takeo,0000,0000,0000,,Heya, Livia-chan.
+Dialogue: 0,0:07:09.10,0:07:10.84,Main,Takeo,0000,0000,0000,,You seem irritated.
+Dialogue: 0,0:07:10.84,0:07:12.08,Main,Livia,0000,0000,0000,,Takeo-dono!
+Dialogue: 0,0:07:12.49,0:07:14.96,Main,Livia,0000,0000,0000,,How dare you deceive me last time!
+Dialogue: 0,0:07:14.96,0:07:16.03,Main,Takeo,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:07:16.03,0:07:18.62,Main,Livia,0000,0000,0000,,The part-time job from the other day!
+Dialogue: 0,0:07:18.62,0:07:23.57,Main,Livia,0000,0000,0000,,How dare you lead me down the path \Nof becoming an evil reseller?!
+Dialogue: 0,0:07:24.05,0:07:27.62,Main,Takeo,0000,0000,0000,,What? There's nothing bad about reselling.
+Dialogue: 0,0:07:27.62,0:07:29.70,Main,Takeo,0000,0000,0000,,It's not against the law or anything.
+Dialogue: 0,0:07:29.70,0:07:34.73,Main,Livia,0000,0000,0000,,E-Either way, I will never fall \Nfor any of your tricks again!
+Dialogue: 0,0:07:34.73,0:07:35.69,Main,Takeo,0000,0000,0000,,Yeah, okay.
+Dialogue: 0,0:07:36.30,0:07:39.43,Main,Takeo,0000,0000,0000,,By the way, Livia-chan, \Nwhat are you up to these days?
+Dialogue: 0,0:07:40.65,0:07:45.10,Main,Livia,0000,0000,0000,,I-I'm helping with some product development \Nfor a certain organization...
+Dialogue: 0,0:07:45.10,0:07:47.41,Main,Takeo,0000,0000,0000,,Wow, sounds like you're doing great!
+Dialogue: 0,0:07:47.41,0:07:49.98,Main,Takeo,0000,0000,0000,,So what's got you so irritated?
+Dialogue: 0,0:07:49.98,0:07:52.86,Main,Livia,0000,0000,0000,,I'm not. I just suffered \Na minor defeat at pachinko.
+Dialogue: 0,0:07:52.86,0:07:57.09,Main,Takeo,0000,0000,0000,,Oh, is that all? Well, pachinko \Nis all about luck, after all.
+Dialogue: 0,0:07:57.09,0:07:59.66,Main,Livia,0000,0000,0000,,All about luck... you say?
+Dialogue: 0,0:07:59.66,0:08:02.20,Main,Livia,0000,0000,0000,,But Kurinohara-dono said seasoned gamblers
+Dialogue: 0,0:08:02.20,0:08:04.57,Main,Livia,0000,0000,0000,,can tell which machines will allow you to win.
+Dialogue: 0,0:08:05.50,0:08:09.46,Main,Takeo,0000,0000,0000,,If he could actually tell winning machines,\Nhe wouldn't be homeless right now.
+Dialogue: 0,0:08:09.46,0:08:10.73,Main,Livia,0000,0000,0000,,A-A valid point!
+Dialogue: 0,0:08:10.73,0:08:13.68,Main,Takeo,0000,0000,0000,,Pachinko is all about enjoying\N the bells and whistles.
+Dialogue: 0,0:08:13.68,0:08:15.56,Main,Takeo,0000,0000,0000,,Winning and losing come second.
+Dialogue: 0,0:08:15.56,0:08:17.55,Main,Livia,0000,0000,0000,,I-I see...
+Dialogue: 0,0:08:17.55,0:08:21.18,Main,Takeo,0000,0000,0000,,If you want to be a real gambler,\N you gotta get into horse or bike racing.
+Dialogue: 0,0:08:21.18,0:08:23.55,Main,Livia,0000,0000,0000,,Oh? Horse racing, you say?
+Dialogue: 0,0:08:21.18,0:08:24.19,Main,Sign,0000,0000,0000,,{\fad(1380,1)\fnArial Black\fs10\shad0\c&H71843C&\3c&HF7FBF6&\pos(458.286,40.286)}Off-Site Sales in Operation
+Dialogue: 0,0:08:21.18,0:08:24.19,Main,Sign,0000,0000,0000,,{\fad(1380,1)\fnArial Black\an8\fs20\shad0\pos(458,133.429)\c&HEAE9E3&\3c&HBC7A3C&}Kasamatsu Racetrack
+Dialogue: 0,0:08:26.97,0:08:32.91,Main,Livia,0000,0000,0000,,As a true warrior, I can tell which \Nhorse is the best at a mere glance!
+Dialogue: 0,0:08:33.36,0:08:37.02,Main,Livia,0000,0000,0000,,Noa-dono, today is finally the \Nday I pay you back double!
+Dialogue: 0,0:08:37.57,0:08:42.07,Main - Top + Italics,Announcer,0000,0000,0000,,Thank you for coming to our racetrack today.
+Dialogue: 0,0:08:38.08,0:08:40.22,Main,Livia,0000,0000,0000,,No, not this one...
+Dialogue: 0,0:08:40.22,0:08:41.78,Main,Livia,0000,0000,0000,,Not this one either.
+Dialogue: 0,0:08:42.07,0:08:46.06,Main - Top + Italics,Announcer,0000,0000,0000,,Tomorrow, we will be opening \Nour doors at 10 AM,
+Dialogue: 0,0:08:42.45,0:08:48.80,Main,Livia,0000,0000,0000,,Main race 3-4? No. If I can at least \Nfind a 5-8 from the last race...
+Dialogue: 0,0:08:46.06,0:08:48.66,Main - Top + Italics,Announcer,0000,0000,0000,,and the first race sales will begin at 10:50.
+Dialogue: 0,0:08:48.80,0:08:51.00,Main,Noa,0000,0000,0000,,How did it go, Livia-sama?
+Dialogue: 0,0:08:49.32,0:08:53.77,Main - Top + Italics,Announcer,0000,0000,0000,,The first race starts at 11:50.
+Dialogue: 0,0:08:51.41,0:08:54.26,Main,Livia,0000,0000,0000,,Noa-dono... What are you doing here?
+Dialogue: 0,0:08:53.77,0:08:56.95,Main - Top + Italics,Announcer,0000,0000,0000,,We await your next visit.
+Dialogue: 0,0:08:54.26,0:08:58.10,Main,Noa,0000,0000,0000,,The first sample of the Livia-sama \Ndoll is finally complete,
+Dialogue: 0,0:08:58.10,0:09:00.98,Main,Noa,0000,0000,0000,,so I wanted to let you know immediately.
+Dialogue: 0,0:09:00.98,0:09:04.95,Main,Livia,0000,0000,0000,,Oh, I see! Thank you for coming \Nall this way, Noa-dono!
+Dialogue: 0,0:09:04.95,0:09:07.48,Main,Livia,0000,0000,0000,,Meanwhile, look at me...
+Dialogue: 0,0:09:07.48,0:09:09.95,Main,Noa,0000,0000,0000,,I take it the results were not favorable.
+Dialogue: 0,0:09:10.91,0:09:14.50,Main,Livia,0000,0000,0000,,If only... If only I were able \Nto actually ride the horse!
+Dialogue: 0,0:09:14.50,0:09:17.42,Main,Livia,0000,0000,0000,,I could even lead a pack horse to victory!
+Dialogue: 0,0:09:17.42,0:09:20.91,Main,Noa,0000,0000,0000,,Livia-sama, they say that victory \Ndepends on the day's luck.
+Dialogue: 0,0:09:20.91,0:09:23.63,Main,Noa,0000,0000,0000,,If you lose, you must simply try again!
+Dialogue: 0,0:09:23.63,0:09:27.27,Main,Noa,0000,0000,0000,,I'd be happy to provide you\Nwith all the war funds you need.
+Dialogue: 0,0:09:27.27,0:09:28.38,Main,Livia,0000,0000,0000,,Noa-dono...
+Dialogue: 0,0:09:28.75,0:09:29.89,Main,Livia,0000,0000,0000,,You're right.
+Dialogue: 0,0:09:29.89,0:09:32.94,Main,Livia,0000,0000,0000,,There should be an opportunity \Nto turn the tables if I don't give up!
+Dialogue: 0,0:09:32.94,0:09:34.59,Main,Noa,0000,0000,0000,,That's the spirit, Livia-sama!
+Dialogue: 0,0:09:34.59,0:09:38.10,Main,Noa,0000,0000,0000,,All right! Next, I shall try \Nmy hand at the bike races!
+Dialogue: 0,0:09:38.10,0:09:40.05,Main,Noa,0000,0000,0000,,Please do your best, Livia-sama!
+Dialogue: 0,0:09:41.34,0:09:42.24,Main,Livia,0000,0000,0000,,I shall!
+Dialogue: 0,0:09:42.06,0:09:44.06,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord2\c&HE865E7&\pos(327.636,257.346)}Gambler
+Dialogue: 0,0:09:44.06,0:09:46.02,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\fs42\shad0\bord2\c&HE865E7&\pos(330.036,118.146)}Gambler
+Dialogue: 0,0:09:46.64,0:09:51.61,Main,Sign,0000,0000,0000,,{\fad(440,700)\bord3\fnCourier New\an9\b1\shad0\fs16\pos(610.857,68.286)}#{\c&H7753BB&}Friendship{\c&HFFFFFF&}Between{\c&H70A5D4&}Girls{\c&HFFFFFF&}(LOL)
+Dialogue: 0,0:09:47.20,0:09:51.99,Main,Brenda,0000,0000,0000,,You'll be investigating Koki Aida, \Na 36-year-old salaryman.
+Dialogue: 0,0:09:52.53,0:09:56.68,Main,Brenda,0000,0000,0000,,He apparently had a very sudden weekend \Nbusiness trip to Shizuoka come up,
+Dialogue: 0,0:09:56.68,0:09:59.71,Main,Brenda,0000,0000,0000,,and there's a high probability \Nit's a rendezvous with his lover.
+Dialogue: 0,0:09:59.71,0:10:01.29,Main,Sosuke,0000,0000,0000,,I see.
+Dialogue: 0,0:10:03.83,0:10:07.09,Main,Brenda,0000,0000,0000,,By the way, I see that girl\N isn't with you today.
+Dialogue: 0,0:10:07.09,0:10:10.11,Main,Sosuke,0000,0000,0000,,Yeah, Sara's going to school now.
+Dialogue: 0,0:10:10.11,0:10:12.80,Main,Brenda,0000,0000,0000,,School? She was able to attend?
+Dialogue: 0,0:10:12.80,0:10:15.43,Main,Sosuke,0000,0000,0000,,Er, well... yes.
+Dialogue: 0,0:10:15.43,0:10:18.62,Main,Brenda,0000,0000,0000,,Sosuke-kun, don't tell me you did it.
+Dialogue: 0,0:10:18.62,0:10:19.52,Main,Sosuke,0000,0000,0000,,Did what?
+Dialogue: 0,0:10:20.46,0:10:22.70,Main,Brenda,0000,0000,0000,,Forged her family register, obviously.
+Dialogue: 0,0:10:23.29,0:10:25.75,Main,Sosuke,0000,0000,0000,,Of course I'd never do that.
+Dialogue: 0,0:10:26.13,0:10:30.98,Main,Sosuke,0000,0000,0000,,Sara's actually my child, \Nso I just got her one normally.
+Dialogue: 0,0:10:31.33,0:10:33.37,Main,Brenda,0000,0000,0000,,She's {\i1}your{\i0} child?!
+Dialogue: 0,0:10:33.37,0:10:37.13,Main,Sosuke,0000,0000,0000,,Yeah, so back in high school...
+Dialogue: 0,0:10:37.13,0:10:38.70,Main,Sosuke,0000,0000,0000,,And there you have it.
+Dialogue: 0,0:10:38.70,0:10:39.94,Main,Brenda,0000,0000,0000,,Really?
+Dialogue: 0,0:10:39.94,0:10:42.16,Main,Sosuke,0000,0000,0000,,R-Really!
+Dialogue: 0,0:10:42.16,0:10:44.66,Main,Sosuke,0000,0000,0000,,I was even able to get her birth certificate.
+Dialogue: 0,0:10:45.21,0:10:48.57,Main - Italics,Brenda,0000,0000,0000,,I'm well aware you can forge \Nall kinds of documents
+Dialogue: 0,0:10:48.57,0:10:50.66,Main - Italics,Brenda,0000,0000,0000,,so long as you know where to go.
+Dialogue: 0,0:10:50.66,0:10:53.67,Main - Italics,Brenda,0000,0000,0000,,But that's not the point here.
+Dialogue: 0,0:10:54.03,0:10:58.45,Main - Italics,Brenda,0000,0000,0000,,The point is that Sosuke \Nnow legally has a child!
+Dialogue: 0,0:10:59.43,0:11:02.98,Main - Italics,Brenda,0000,0000,0000,,That means if I were to marry Sosuke-kun,
+Dialogue: 0,0:11:02.98,0:11:06.67,Main - Italics,Brenda,0000,0000,0000,,I'd be that little girl's mother!
+Dialogue: 0,0:11:07.93,0:11:10.32,Main,Sara,0000,0000,0000,,I look forward to our \Nfuture together, Mother.
+Dialogue: 0,0:11:10.32,0:11:13.43,Main,Sara,0000,0000,0000,,Wh-What should I do?!
+Dialogue: 0,0:11:14.37,0:11:16.23,Main,Sosuke,0000,0000,0000,,Anyway, I'll be going now.
+Dialogue: 0,0:11:18.16,0:11:20.41,Main,Brenda,0000,0000,0000,,This is definitely an issue.
+Dialogue: 0,0:11:21.15,0:11:23.95,Main,Tateyama,0000,0000,0000,,No, I actually believe this is your chance.
+Dialogue: 0,0:11:23.95,0:11:25.25,Main,Brenda,0000,0000,0000,,My chance?
+Dialogue: 0,0:11:25.25,0:11:27.96,Main,Tateyama,0000,0000,0000,,If you continue to indirectly\N provide for Kaburaya-sama
+Dialogue: 0,0:11:27.96,0:11:31.16,Main,Tateyama,0000,0000,0000,,by issuing him unnecessary investigations,
+Dialogue: 0,0:11:31.16,0:11:33.89,Main,Tateyama,0000,0000,0000,,you're basically just \Nwaiting for another woman
+Dialogue: 0,0:11:33.89,0:11:36.62,Main,Tateyama,0000,0000,0000,,to steal him from right under your nose.
+Dialogue: 0,0:11:36.89,0:11:41.12,Main,Tateyama,0000,0000,0000,,Now that there's been a significant change \Nin Kaburaya-sama's life,
+Dialogue: 0,0:11:41.12,0:11:44.09,Main,Tateyama,0000,0000,0000,,I believe this is the ideal opportunity\Nto take a gamble.
+Dialogue: 0,0:11:46.03,0:11:49.48,Main,Brenda,0000,0000,0000,,I have a few comments about how \Nyou worded that, but whatever.
+Dialogue: 0,0:11:50.85,0:11:52.83,Main,Brenda,0000,0000,0000,,Tell me more.
+Dialogue: 0,0:11:52.83,0:11:55.69,Main,Tateyama,0000,0000,0000,,I believe that, up until this point,
+Dialogue: 0,0:11:55.69,0:11:59.06,Main,Tateyama,0000,0000,0000,,Kaburaya-sama had no strong interest \Nin getting married or even romance.
+Dialogue: 0,0:11:59.06,0:12:00.07,Main,Brenda,0000,0000,0000,,You're right.
+Dialogue: 0,0:12:00.07,0:12:03.55,Main,Brenda,0000,0000,0000,,He's mentioned that he's seen\N so much cheating and adultery
+Dialogue: 0,0:12:03.55,0:12:06.47,Main,Brenda,0000,0000,0000,,that he can't even think \Nabout being in a relationship.
+Dialogue: 0,0:12:07.77,0:12:08.90,Main,Brenda,0000,0000,0000,,What is it?
+Dialogue: 0,0:12:08.90,0:12:13.45,Main,Tateyama,0000,0000,0000,,Nothing. But now that he has a child,\N that should change things.
+Dialogue: 0,0:12:13.89,0:12:16.41,Main,Tateyama,0000,0000,0000,,If he'll be supporting her\N for a number of years,
+Dialogue: 0,0:12:14.38,0:12:32.23,Main,Sign,0000,0000,0000,,{\an8\fnArial\b1\fs18\shad0\bord3\c&H000000&\3c&HEDF3EF&}Various Life Expenses
+Dialogue: 0,0:12:16.41,0:12:18.71,Main,Tateyama,0000,0000,0000,,it's going to impact his finances greatly.
+Dialogue: 0,0:12:18.71,0:12:22.55,Main,Tateyama,0000,0000,0000,,I'm sure that Kaburaya-sama is looking for \Nsomeone who can help with the household.
+Dialogue: 0,0:12:22.99,0:12:26.74,Main,Tateyama,0000,0000,0000,,Besides that, the life of a \Ndetective is rather unpredictable,
+Dialogue: 0,0:12:26.74,0:12:29.99,Main,Tateyama,0000,0000,0000,,so he'll probably need someone \Nelse to look after the child.
+Dialogue: 0,0:12:30.35,0:12:31.35,Main,Tateyama,0000,0000,0000,,Which means...
+Dialogue: 0,0:12:31.35,0:12:32.23,Main,Brenda,0000,0000,0000,,Which means?
+Dialogue: 0,0:12:32.51,0:12:33.86,Main,Tateyama,0000,0000,0000,,Since you are, in contrast,
+Dialogue: 0,0:12:33.86,0:12:37.23,Main,Tateyama,0000,0000,0000,,a lawyer with high earnings \Nand quite some time on your hands,
+Dialogue: 0,0:12:37.23,0:12:41.53,Main,Tateyama,0000,0000,0000,,you would be prime real estate \Nfor Kaburaya-sama right now.
+Dialogue: 0,0:12:41.53,0:12:43.62,Main,Brenda,0000,0000,0000,,I-I see...
+Dialogue: 0,0:12:43.62,0:12:45.34,Main,Brenda,0000,0000,0000,,But you make it sound like
+Dialogue: 0,0:12:45.34,0:12:48.70,Main,Brenda,0000,0000,0000,,he's just going to marry me \Nout of necessity and self-interest.
+Dialogue: 0,0:12:48.70,0:12:53.01,Main,Brenda,0000,0000,0000,,Personally, I would like \Nto be loved for my charms...
+Dialogue: 0,0:12:53.01,0:12:53.70,Main,Tateyama,0000,0000,0000,,Tch.
+Dialogue: 0,0:12:54.05,0:12:55.93,Main,Brenda,0000,0000,0000,,I heard that, you know.
+Dialogue: 0,0:12:55.93,0:12:57.11,Main,Tateyama,0000,0000,0000,,You heard nothing, my lady.
+Dialogue: 0,0:12:57.11,0:12:59.20,Main,Tateyama,0000,0000,0000,,Not to mention that you are a corrupt,
+Dialogue: 0,0:12:59.20,0:13:02.32,Main,Tateyama,0000,0000,0000,,physically child-like lawyer \Nwho loves to tear families apart.
+Dialogue: 0,0:13:02.32,0:13:06.12,Main,Tateyama,0000,0000,0000,,There is no way that a poor,\N naive detective like Kaburaya-sama
+Dialogue: 0,0:13:06.12,0:13:09.34,Main,Tateyama,0000,0000,0000,,will ever find anything personally\Ncharming about you.
+Dialogue: 0,0:13:10.17,0:13:12.29,Main,Tateyama,0000,0000,0000,,Did that get through to you, my lady?
+Dialogue: 0,0:13:12.29,0:13:14.81,Main,Tateyama,0000,0000,0000,,If you want to make Kaburaya-sama yours,
+Dialogue: 0,0:13:14.81,0:13:18.30,Main,Tateyama,0000,0000,0000,,you'll have to use your faculties \Nas a lawyer to the fullest
+Dialogue: 0,0:13:18.30,0:13:20.18,Main,Tateyama,0000,0000,0000,,and capitalize on his needs.
+Dialogue: 0,0:13:21.91,0:13:24.38,Main,Brenda,0000,0000,0000,,Okay, I'll give it a try.
+Dialogue: 0,0:13:25.15,0:13:26.99,Main,Sign,0000,0000,0000,,{\fad(400,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}The Next Week
+Dialogue: 0,0:13:26.98,0:13:30.44,Main,Brenda,0000,0000,0000,,This is a rather famous \Nhot spring inn, isn't it?
+Dialogue: 0,0:13:30.81,0:13:34.31,Main,Sosuke,0000,0000,0000,,I staked out the whole night, \Nbut that's the only photo I could get.
+Dialogue: 0,0:13:34.31,0:13:36.86,Main,Brenda,0000,0000,0000,,This is plenty of evidence, though.
+Dialogue: 0,0:13:38.23,0:13:39.93,Main - Italics,Brenda,0000,0000,0000,,A hot spring inn?
+Dialogue: 0,0:13:42.20,0:13:44.43,Main - Italics,Brenda,0000,0000,0000,,Sosuke-kun and I could...
+Dialogue: 0,0:13:48.30,0:13:51.20,Main,Brenda,0000,0000,0000,,This is my first time, so be gentle.
+Dialogue: 0,0:13:53.17,0:13:55.90,Main,Sara,0000,0000,0000,,I look forward to our \Nfuture together, Mother.
+Dialogue: 0,0:13:56.86,0:13:58.15,Main,Sosuke,0000,0000,0000,,Is something wrong?!
+Dialogue: 0,0:13:58.15,0:13:59.81,Main,Brenda,0000,0000,0000,,N-No, I'm fine.
+Dialogue: 0,0:14:00.75,0:14:02.28,Main,Brenda,0000,0000,0000,,Things were going so well, too...
+Dialogue: 0,0:14:02.69,0:14:06.59,Main,Brenda,0000,0000,0000,,By the way, did Sara-chan \Naccompany you on this case?
+Dialogue: 0,0:14:06.59,0:14:09.74,Main,Sosuke,0000,0000,0000,,Oh, no. I had her spend \Nthe night at a friend's house.
+Dialogue: 0,0:14:10.11,0:14:12.88,Main,Sosuke,0000,0000,0000,,Remember Yuna Naganawa, \Nthe bullied girl who
+Dialogue: 0,0:14:12.88,0:14:14.82,Main,Sosuke,0000,0000,0000,,I asked you to send some certified mail for?
+Dialogue: 0,0:14:15.34,0:14:17.39,Main,Sosuke,0000,0000,0000,,She and Sara are good friends.
+Dialogue: 0,0:14:17.74,0:14:20.40,Main,Brenda,0000,0000,0000,,I see. But you can't have her \Nstay with a friend
+Dialogue: 0,0:14:20.40,0:14:22.98,Main,Brenda,0000,0000,0000,,every time you have to work late nights.
+Dialogue: 0,0:14:22.98,0:14:24.69,Main,Sosuke,0000,0000,0000,,Yeah, I guess you have a point.
+Dialogue: 0,0:14:24.69,0:14:29.54,Main,Brenda,0000,0000,0000,,Don't you need someone who'll stay at home \Nto take care of your daughter?
+Dialogue: 0,0:14:29.54,0:14:31.21,Main,Brenda,0000,0000,0000,,For example...
+Dialogue: 0,0:14:31.21,0:14:34.08,Main,Brenda,0000,0000,0000,,You know, a mother figure.
+Dialogue: 0,0:14:34.66,0:14:39.51,Main,Sosuke,0000,0000,0000,,True. Having a mother around would \Nprobably be better for Sara, too.
+Dialogue: 0,0:14:39.51,0:14:42.90,Main,Sosuke,0000,0000,0000,,But there's nothing I can do if \NI can't find anyone to marry me.
+Dialogue: 0,0:14:42.90,0:14:46.51,Main,Brenda,0000,0000,0000,,Well, if you try looking, \Nyou might find someone immediately.
+Dialogue: 0,0:14:46.51,0:14:48.02,Main,Sosuke,0000,0000,0000,,Nah, that's not happening.
+Dialogue: 0,0:14:48.02,0:14:50.99,Main,Sosuke,0000,0000,0000,,I guarantee you, 10 billion percent, \Nthat no woman would ever
+Dialogue: 0,0:14:50.99,0:14:52.66,Main,Sosuke,0000,0000,0000,,marry a poor detective with a kid like me.
+Dialogue: 0,0:14:52.66,0:14:54.44,Main,Brenda,0000,0000,0000,,You never know!
+Dialogue: 0,0:14:54.44,0:14:56.41,Main,Brenda,0000,0000,0000,,You might find some prime real estate
+Dialogue: 0,0:14:56.41,0:14:59.88,Main,Brenda,0000,0000,0000,,that's financially stable and able \Nto take care of your daughter...
+Dialogue: 0,0:14:59.88,0:15:03.28,Main,Brenda,0000,0000,0000,,She might even be right under your nose.
+Dialogue: 0,0:15:04.44,0:15:06.83,Main,Sosuke,0000,0000,0000,,Man, things would be so easy\N if that were true.
+Dialogue: 0,0:15:06.83,0:15:10.59,Main,Sosuke,0000,0000,0000,,But Sara and I are making things work for now.
+Dialogue: 0,0:15:10.59,0:15:14.57,Main,Sosuke,0000,0000,0000,,She's got a good head on her shoulders, \Nso leaving her home alone isn't an issue.
+Dialogue: 0,0:15:14.57,0:15:16.09,Main,Brenda,0000,0000,0000,,I-I see...
+Dialogue: 0,0:15:16.46,0:15:19.22,Main,Brenda,0000,0000,0000,,Well, here's your pay for this assignment.
+Dialogue: 0,0:15:19.22,0:15:20.07,Main,Sosuke,0000,0000,0000,,Thanks.
+Dialogue: 0,0:15:20.36,0:15:21.16,Main,Sosuke,0000,0000,0000,,Hmm?
+Dialogue: 0,0:15:23.48,0:15:25.36,Main,Sosuke,0000,0000,0000,,Isn't this a bit much?
+Dialogue: 0,0:15:25.36,0:15:29.18,Main,Brenda,0000,0000,0000,,I've included a little gratuity\Nsince you're always helping me out.
+Dialogue: 0,0:15:29.18,0:15:30.74,Main,Brenda,0000,0000,0000,,Consider it a special bonus.
+Dialogue: 0,0:15:31.31,0:15:33.91,Main,Sosuke,0000,0000,0000,,Is this because you're concerned for me?
+Dialogue: 0,0:15:33.91,0:15:36.00,Main,Sosuke,0000,0000,0000,,In that case, I don't need it.
+Dialogue: 0,0:15:36.00,0:15:38.48,Main,Sosuke,0000,0000,0000,,I'm not actually strapped for cash right now.
+Dialogue: 0,0:15:38.48,0:15:40.76,Main,Brenda,0000,0000,0000,,You liar. That's not possible.
+Dialogue: 0,0:15:40.76,0:15:45.12,Main,Sosuke,0000,0000,0000,,No, I'm dead serious. Sara's been \Nwinning big at the horse races.
+Dialogue: 0,0:15:45.13,0:15:49.30,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord0\c&H1A00E4&\pos(322.4,98.8)}Monthly Earnings
+Dialogue: 0,0:15:45.13,0:15:49.30,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord2\c&HD3FD19&\pos(260,272.4)}Sara
+Dialogue: 0,0:15:45.13,0:15:49.30,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord2\c&H0AF0EF&\pos(378.4,272.4)}Sosuke
+Dialogue: 0,0:15:45.57,0:15:49.13,Main,Sosuke,0000,0000,0000,,Honestly, Sara's made more \Nthis month than I have.
+Dialogue: 1,0:15:47.32,0:15:49.47,Main - Top,Sosuke BG,0000,0000,0000,,Wh-Whoa...
+Dialogue: 0,0:15:49.13,0:15:52.36,Main,Brenda,0000,0000,0000,,You're letting your child\N bet on horse races?!
+Dialogue: 0,0:15:52.36,0:15:55.56,Main,Sosuke,0000,0000,0000,,J-Just so we're clear, \NI'm the one buying the tickets.
+Dialogue: 0,0:15:55.56,0:15:58.81,Main,Brenda,0000,0000,0000,,Even so, introducing her \Nto gambling as a child...
+Dialogue: 0,0:15:58.81,0:16:01.09,Main,Sosuke,0000,0000,0000,,I honestly thought the same thing,
+Dialogue: 0,0:16:01.09,0:16:04.93,Main,Sosuke,0000,0000,0000,,but making her quit when she's \Non a hot streak feels wrong too.
+Dialogue: 0,0:16:05.26,0:16:08.38,Main,Sosuke,0000,0000,0000,,It's like she's betting\N in a fundamentally reliable way,
+Dialogue: 0,0:16:08.38,0:16:12.08,Main,Sosuke,0000,0000,0000,,but her judgment when it really \Ncomes down to it is insanely good.
+Dialogue: 0,0:16:14.79,0:16:18.59,Main,Brenda,0000,0000,0000,,A-Anyway, just humbly accept this money!
+Dialogue: 0,0:16:18.59,0:16:20.75,Main,Brenda,0000,0000,0000,,I'm a lawyer, and I'm rich!
+Dialogue: 0,0:16:21.01,0:16:23.71,Main,Brenda,0000,0000,0000,,I'm nothing like you, you poor detective!
+Dialogue: 0,0:16:24.93,0:16:27.34,Main,Sosuke,0000,0000,0000,,Well, I guess I'll take it if you insist,
+Dialogue: 0,0:16:27.34,0:16:30.48,Main,Sosuke,0000,0000,0000,,but flaunting your wealth\N like that is pretty uncouth.
+Dialogue: 0,0:16:30.48,0:16:31.77,Main,Brenda,0000,0000,0000,,U-Un...
+Dialogue: 0,0:16:31.77,0:16:34.17,Main,Sosuke,0000,0000,0000,,Welp, I'll be on my way.
+Dialogue: 0,0:16:39.27,0:16:42.15,Main,Tateyama,0000,0000,0000,,I must say, you are absolutely \Nawful at selling yourself.
+Dialogue: 0,0:16:42.15,0:16:44.64,Main,Brenda,0000,0000,0000,,Stop! I don't want to hear any of it!
+Dialogue: 0,0:16:45.16,0:16:47.34,Main,Brenda,0000,0000,0000,,He called me uncouth...
+Dialogue: 0,0:16:47.34,0:16:49.61,Main,Brenda,0000,0000,0000,,Does he hate me now?
+Dialogue: 0,0:16:50.04,0:16:52.77,Main,Tateyama,0000,0000,0000,,It did seem as though his feelings were hurt,
+Dialogue: 0,0:16:52.77,0:16:56.69,Main,Tateyama,0000,0000,0000,,but Kaburaya-sama is not \Nso myopic as to despise you over this.
+Dialogue: 0,0:16:56.95,0:16:58.48,Main,Brenda,0000,0000,0000,,Y-You're right.
+Dialogue: 0,0:16:58.48,0:17:04.16,Main,Tateyama,0000,0000,0000,,On that note, it was quite a surprise that \NKaburaya-sama is not in financial peril.
+Dialogue: 0,0:17:04.16,0:17:07.16,Main,Tateyama,0000,0000,0000,,We can no longer flex \Nyour one strength, my lady.
+Dialogue: 0,0:17:07.16,0:17:10.21,Main,Brenda,0000,0000,0000,,Which means I'll just have \Nto charm him with my personality.
+Dialogue: 0,0:17:10.21,0:17:12.59,Main,Tateyama,0000,0000,0000,,Well? Do you even have any charms?
+Dialogue: 0,0:17:12.59,0:17:15.13,Main,Brenda,0000,0000,0000,,W-Well, I'll start working on them right now!
+Dialogue: 0,0:17:15.13,0:17:17.04,Main,Brenda,0000,0000,0000,,Anyway, enough talk for now.
+Dialogue: 0,0:17:17.36,0:17:20.17,Main,Brenda,0000,0000,0000,,Contact Aida-san immediately.
+Dialogue: 0,0:17:20.98,0:17:25.52,Main,Brenda,0000,0000,0000,,We shall prepare to send \Nthis cheating husband to hell.
+Dialogue: 0,0:17:28.65,0:17:31.47,Main,Sign,0000,0000,0000,,{\fad(400,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}The Next Day
+Dialogue: 0,0:17:28.78,0:17:31.47,Main - Top,Brenda,0000,0000,0000,,You took longer than usual this time,\NHaruka-chan.
+Dialogue: 0,0:17:31.47,0:17:36.29,Main,Neya,0000,0000,0000,,Yes, well... Apparently, I wasn't his type.
+Dialogue: 0,0:17:37.14,0:17:41.79,Main,Brenda,0000,0000,0000,,Still, I'm impressed you made the honey trap\N work in the end nonetheless.
+Dialogue: 0,0:17:42.42,0:17:43.66,Main,Neya,0000,0000,0000,,Thanks.
+Dialogue: 0,0:17:44.65,0:17:45.53,Main,Brenda,0000,0000,0000,,Say...
+Dialogue: 0,0:17:46.34,0:17:49.91,Main,Brenda,0000,0000,0000,,Do you mind if I ask how I \Ncan be more desirable, like you?
+Dialogue: 0,0:17:49.91,0:17:52.66,Main,Neya,0000,0000,0000,,You want to be more desirable, Aisaki-sensei?
+Dialogue: 0,0:17:53.05,0:17:56.02,Main,Brenda,0000,0000,0000,,Well, I happen to be in love.
+Dialogue: 0,0:17:56.28,0:17:59.09,Main,Neya,0000,0000,0000,,I see. What's he like?
+Dialogue: 0,0:17:59.09,0:18:01.54,Main,Brenda,0000,0000,0000,,Well, let's see...
+Dialogue: 0,0:18:01.54,0:18:05.93,Main,Brenda,0000,0000,0000,,He's pretty normal, I think.\NHe's like any other guy.
+Dialogue: 0,0:18:05.93,0:18:07.13,Main,Neya,0000,0000,0000,,How old is he?
+Dialogue: 0,0:18:07.13,0:18:08.56,Main,Brenda,0000,0000,0000,,Around thirty.
+Dialogue: 0,0:18:08.56,0:18:10.39,Main,Neya,0000,0000,0000,,What are his hobbies or favorite foods?
+Dialogue: 0,0:18:10.39,0:18:11.50,Main,Brenda,0000,0000,0000,,No idea.
+Dialogue: 0,0:18:11.50,0:18:12.65,Main,Neya,0000,0000,0000,,Is he single?
+Dialogue: 0,0:18:12.65,0:18:13.77,Main,Brenda,0000,0000,0000,,Well, of course!
+Dialogue: 0,0:18:13.77,0:18:15.13,Main,Neya,0000,0000,0000,,What does he do?
+Dialogue: 0,0:18:15.75,0:18:17.98,Main,Brenda,0000,0000,0000,,He's a normal salaryman, I believe...
+Dialogue: 0,0:18:17.98,0:18:19.30,Main,Neya,0000,0000,0000,,Hmm...
+Dialogue: 0,0:18:19.30,0:18:21.74,Main,Neya,0000,0000,0000,,If you want someone that \Nnormal to fall for you,
+Dialogue: 0,0:18:21.74,0:18:24.94,Main,Neya,0000,0000,0000,,I think just pursuing him \Nnormally would be best.
+Dialogue: 0,0:18:24.94,0:18:27.66,Main,Brenda,0000,0000,0000,,And what do you mean by \N"pursuing him normally"?
+Dialogue: 0,0:18:27.66,0:18:31.68,Main,Neya,0000,0000,0000,,Well, the method I often use is touching them.
+Dialogue: 0,0:18:31.68,0:18:33.14,Main,Brenda,0000,0000,0000,,Touching them?
+Dialogue: 0,0:18:33.14,0:18:34.25,Main,Neya,0000,0000,0000,,Well...
+Dialogue: 0,0:18:36.65,0:18:42.56,Main,Neya,0000,0000,0000,,I'll sit next to them wherever we go,\Nthen subtly and naturally...
+Dialogue: 0,0:18:42.56,0:18:45.72,Main,Neya,0000,0000,0000,,Oh dear, I think I might be a bit drunk...
+Dialogue: 0,0:18:47.91,0:18:52.32,Main,Brenda,0000,0000,0000,,I-I see! You just made my heart skip a beat\Neven though I'm a woman.
+Dialogue: 0,0:18:52.32,0:18:56.05,Main,Neya,0000,0000,0000,,This method works perfectly on most men.
+Dialogue: 0,0:18:56.05,0:19:00.15,Main,Neya,0000,0000,0000,,You can also loosen your collar and \Nlet him get a glimpse of your cleav—
+Dialogue: 0,0:19:02.17,0:19:05.13,Main,Neya,0000,0000,0000,,Er, yeah, maybe you can cook for him?
+Dialogue: 0,0:19:05.13,0:19:06.93,Main,Brenda,0000,0000,0000,,I appreciate the consideration.
+Dialogue: 0,0:19:06.93,0:19:11.05,Main,Brenda,0000,0000,0000,,But I've never cooked before.
+Dialogue: 0,0:19:11.05,0:19:13.43,Main,Neya,0000,0000,0000,,Well, you can start learning now.
+Dialogue: 0,0:19:13.75,0:19:16.69,Main,Neya,0000,0000,0000,,Does he normally cook for himself?
+Dialogue: 0,0:19:16.69,0:19:18.74,Main,Brenda,0000,0000,0000,,Well, he fixes his own meals,
+Dialogue: 0,0:19:18.74,0:19:21.50,Main,Brenda,0000,0000,0000,,but it's mostly hot pot\N and instant noodles.
+Dialogue: 0,0:19:21.50,0:19:22.48,Main,Neya,0000,0000,0000,,Hmm...
+Dialogue: 0,0:19:22.87,0:19:25.85,Main,Neya,0000,0000,0000,,In that case, you should go \Nwith classic meat and potatoes.
+Dialogue: 0,0:19:26.17,0:19:28.59,Main,Neya,0000,0000,0000,,It's not at all hard to make,
+Dialogue: 0,0:19:28.59,0:19:31.57,Main,Neya,0000,0000,0000,,but they always think it's a huge deal.
+Dialogue: 0,0:19:32.01,0:19:36.50,Main,Neya,0000,0000,0000,,It's the best dish to ensure\N a glowing response from guys.
+Dialogue: 0,0:19:36.50,0:19:38.14,Main,Brenda,0000,0000,0000,,I see.
+Dialogue: 0,0:19:38.14,0:19:41.26,Main,Brenda,0000,0000,0000,,Tateyama, can you make meat and potatoes?
+Dialogue: 0,0:19:41.26,0:19:43.99,Main,Tateyama,0000,0000,0000,,No. I don't cook at all either.
+Dialogue: 0,0:19:43.99,0:19:47.70,Main,Neya,0000,0000,0000,,That's surprising. You look like \Nyou can do anything, Tateyama-san.
+Dialogue: 0,0:19:47.70,0:19:51.16,Main,Tateyama,0000,0000,0000,,Well, my boyfriend doesn't \Nconsume food, so...
+Dialogue: 0,0:19:51.88,0:19:53.76,Main,Brenda,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:19:53.76,0:19:55.34,Main,Brenda,0000,0000,0000,,More importantly, Haruka-chan...
+Dialogue: 0,0:19:55.34,0:19:57.58,Main,Brenda,0000,0000,0000,,I know that this is forward,
+Dialogue: 0,0:19:57.58,0:20:01.63,Main,Brenda,0000,0000,0000,,but would you mind teaching me \Nhow to make meat and potatoes?
+Dialogue: 0,0:20:01.63,0:20:03.97,Main,Neya,0000,0000,0000,,Sure! When would you like to do it?
+Dialogue: 0,0:20:03.97,0:20:06.64,Main,Brenda,0000,0000,0000,,In that case, how about right now?
+Dialogue: 0,0:20:07.11,0:20:10.09,Main,Neya,0000,0000,0000,,I don't have other plans today, \Nso that's fine with me.
+Dialogue: 0,0:20:17.03,0:20:19.75,Main - Italics,Neya,0000,0000,0000,,I wonder if this is what it will be like if
+Dialogue: 0,0:20:19.75,0:20:22.16,Main - Italics,Neya,0000,0000,0000,,I marry Senpai and Sara-chan \Nbecomes my daughter.
+Dialogue: 0,0:20:22.16,0:20:24.50,Main - Italics,Neya,0000,0000,0000,,Maybe it won't be so bad after all.
+Dialogue: 0,0:20:29.34,0:20:32.44,Main,Neya,0000,0000,0000,,Yeah, this is pretty good for your first try.
+Dialogue: 0,0:20:35.27,0:20:39.47,Main,Brenda,0000,0000,0000,,But it certainly isn't fit\N to serve someone yet...
+Dialogue: 0,0:20:39.78,0:20:42.33,Main,Neya,0000,0000,0000,,Actually, you can tell\N that you worked hard on it,
+Dialogue: 0,0:20:42.33,0:20:44.92,Main,Neya,0000,0000,0000,,so it might make them happy.
+Dialogue: 0,0:20:44.92,0:20:46.67,Main,Brenda,0000,0000,0000,,Y-You think so?
+Dialogue: 0,0:20:46.94,0:20:49.63,Main,Brenda,0000,0000,0000,,Haruka-chan, thanks for everything today.
+Dialogue: 0,0:20:49.63,0:20:52.64,Main,Brenda,0000,0000,0000,,Would you mind teaching me \Nhow to cook more sometime?
+Dialogue: 0,0:20:54.04,0:20:58.61,Main,Neya,0000,0000,0000,,I'd be happy to! I'd love \Nto learn more recipes myself.
+Dialogue: 0,0:20:58.61,0:21:00.96,Main,Neya,0000,0000,0000,,Let's both get better together.
+Dialogue: 0,0:21:00.96,0:21:02.76,Main,Brenda,0000,0000,0000,,Yes, I look forward to it.
+Dialogue: 0,0:21:03.07,0:21:05.91,Main,Sign,0000,0000,0000,,{\fad(230,1)\fnArial\fs16\fay.06\shad0\bord0\b1\c&H0D4448&\pos(303.272,118.727)}Kaburaya Detective Agency
+Dialogue: 0,0:21:04.70,0:21:05.89,Main,Sosuke,0000,0000,0000,,Coming!
+Dialogue: 0,0:21:07.74,0:21:09.38,Main,Sosuke,0000,0000,0000,,Oh, hey. Welcome.
+Dialogue: 0,0:21:09.38,0:21:10.60,Main,Sosuke,0000,0000,0000,,Sara's inside.
+Dialogue: 0,0:21:10.60,0:21:12.43,Main,Yuna,0000,0000,0000,,Um, Mister...
+Dialogue: 0,0:21:13.20,0:21:14.25,Main,Yuna,0000,0000,0000,,Here.
+Dialogue: 0,0:21:17.01,0:21:19.87,Main,Brenda,0000,0000,0000,,These are the documents for the new case.
+Dialogue: 0,0:21:19.87,0:21:20.82,Main,Sosuke,0000,0000,0000,,Thanks.
+Dialogue: 0,0:21:23.12,0:21:24.43,Main,Sosuke,0000,0000,0000,,Welp...
+Dialogue: 0,0:21:24.43,0:21:25.54,Main,Brenda,0000,0000,0000,,W-Wait.
+Dialogue: 0,0:21:26.46,0:21:28.88,Main,Brenda,0000,0000,0000,,I-It's almost lunchtime, isn't it?
+Dialogue: 0,0:21:28.88,0:21:31.34,Main,Brenda,0000,0000,0000,,I happened to make too much food.
+Dialogue: 0,0:21:31.34,0:21:33.73,Main,Brenda,0000,0000,0000,,Would you take some of it off my hands?
+Dialogue: 0,0:21:33.73,0:21:36.76,Main,Sosuke,0000,0000,0000,,Wow, I didn't know you cooked, Brenda-san.
+Dialogue: 0,0:21:36.76,0:21:39.20,Main,Brenda,0000,0000,0000,,W-Well, sometimes...
+Dialogue: 0,0:21:39.20,0:21:41.08,Main,Sosuke,0000,0000,0000,,So, what did you make?
+Dialogue: 0,0:21:42.81,0:21:44.18,Main,Brenda,0000,0000,0000,,Meat and potatoes.
+Dialogue: 0,0:21:44.18,0:21:49.56,Main,Sosuke,0000,0000,0000,,Ah... Sorry, I actually have way too much \Nof that at home right now.
+Dialogue: 0,0:21:49.56,0:21:51.82,Main,Brenda,0000,0000,0000,,Huh?! You made some too, Sosuke-kun?
+Dialogue: 0,0:21:51.82,0:21:54.60,Main,Sosuke,0000,0000,0000,,No. Remember that Yuna girl \NI mentioned the other day?
+Dialogue: 0,0:21:55.12,0:21:57.64,Flashback,Sara,0000,0000,0000,,Ooh, so this is meat and potatoes?
+Dialogue: 0,0:21:57.64,0:22:00.56,Flashback,Yuna,0000,0000,0000,,Since you said you'd never had it, Sara.
+Dialogue: 0,0:22:00.56,0:22:03.25,Flashback,Sara,0000,0000,0000,,You actually made this for me?
+Dialogue: 0,0:22:03.25,0:22:05.59,Flashback,Sara,0000,0000,0000,,Nothing beats having a best friend!
+Dialogue: 0,0:22:06.95,0:22:10.42,Main,Brenda,0000,0000,0000,,For reference, how did her \Nmeat and potatoes taste?
+Dialogue: 0,0:22:10.42,0:22:11.86,Main,Sosuke,0000,0000,0000,,They were stupidly good.
+Dialogue: 0,0:22:12.64,0:22:15.05,Main,Brenda,0000,0000,0000,,Huh... I-I see.
+Dialogue: 0,0:22:15.05,0:22:18.82,Main,Sosuke,0000,0000,0000,,She lives alone with her mom, \Nso Yuna apparently does all the cooking.
+Dialogue: 0,0:22:18.82,0:22:21.88,Main,Sosuke,0000,0000,0000,,She's just a middle schooler,\Nbut her skills are really impressive.
+Dialogue: 0,0:22:21.88,0:22:24.98,Main,Sosuke,0000,0000,0000,,Before I knew it, \NI was already asking for seconds...
+Dialogue: 0,0:23:50.45,0:23:54.95,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs14\shad0\c&H224453&\3c&H66E5F4&\pos(319.6,96.133)\4c&H55DFEF&}I (warawa) will wear pigtails!\N-Yume Mizusawa
+Dialogue: 0,0:23:54.95,0:24:09.96,Main,Sign,0000,0000,0000,,{\bord3\fnCourier New\b1\shad0\fs16\pos(538.91,290.364)}#Next Time
+Dialogue: 0,0:23:55.51,0:23:58.16,Main - Top,Sara,0000,0000,0000,,The seventh princess, \NSara da Odin, no longer exists.
+Dialogue: 0,0:23:58.45,0:24:03.99,Main - Top,Sara,0000,0000,0000,,Therefore, Livia, live your life \Nas you please in this world.
+Dialogue: 0,0:24:03.99,0:24:07.89,Main - Top,Sara,0000,0000,0000,,I'm proud to have had someone \Nas loyal as you serve at my side.
+Dialogue: 0,0:24:07.89,0:24:09.47,Main - Top,Livia,0000,0000,0000,,You humble me with your words.
+
+ 
